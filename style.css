@@ -1,0 +1,64 @@
+body{
+    font-family: Arial, sans-serif;
+    background:linear-gradient(137deg,#cfe8f4, #87ceeb); /*nmakes the page look like an app instead of plain white */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    min-height: 100vh;
+    
+}
+
+.container{
+    text-align: center;
+}
+
+.quote-box{
+    background-color: rgb(156, 197, 238);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 5px 5px 8px rgb(141, 207, 233) ;
+    width: 450px;
+}
+
+h1{
+margin-bottom: 25px;
+color: #333;
+}
+
+#quote{
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #444;
+    line-height: 1.5;
+    transition: opacity 0.5s;
+}
+
+#name{
+    font-style: italic;
+    margin-bottom: 20px;
+    font-size: 16px;
+    color: #666;
+    transition: opacity 0.5s;
+    min-height: 1.2rem;
+}
+#btn{
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background: #4facfe;
+    cursor: pointer;
+    transition: 0.4s;
+}
+#btn:hover{
+    background: #2a8bf2;
+    transform: scale(1.05);
+    
+}
+
+.fade{
+    opacity: 0;
+    transition: 0.5
+    s;
+}
